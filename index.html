@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>教員セルフチェック | 授業づくり・振り返りサポート</title>
+  <meta name="description" content="教員がいま抱えている悩みを整理し、授業づくり・対話・PBL・評価・振り返りの現在地点を確認するセルフチェックアプリです。" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="ambient ambient-a"></div>
+  <div class="ambient ambient-b"></div>
+
+  <header class="site-header">
+    <nav class="topbar">
+      <a class="brand" href="#top" aria-label="トップへ">
+        <span class="brand-icon">N</span>
+        <span><strong>NOLTYプランナーズ</strong><small>教員セルフチェック</small></span>
+      </a>
+      <div class="top-actions">
+        <button class="btn ghost" id="resetBtn" type="button">最初から</button>
+        <button class="btn light" id="printBtn" type="button">結果を保存・印刷</button>
+      </div>
+    </nav>
+
+    <section class="hero container" id="top">
+      <div class="hero-copy">
+        <p class="eyebrow">5分で、今の状態をやさしく整理</p>
+        <h1>先生の悩みを、<br>次の一歩に変えるセルフチェック。</h1>
+        <p class="lead">
+          授業づくり、探究・PBL、企業や地域との連携、評価、振り返り。<br>
+          うまく言葉にできない不安を一度整理し、無理なく改善へ向かう入口を見つけます。
+        </p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#check">セルフチェックを始める</a>
+          <a class="btn soft" href="#comfort">どんな悩みを整理できるか</a>
+        </div>
+        <div class="comfort-note">
+          <b>これは評価ではありません。</b>
+          <span>先生ご自身が、今の状況を少し客観的に見て、相談や研修につなげるための確認です。</span>
+        </div>
+      </div>
+      <figure class="hero-visual">
+        <img src="./assets/photos/hero-teacher.jpg" alt="教員と生徒がタブレットを見ながら授業について対話している様子" />
+      </figure>
+    </section>
+  </header>
+
+  <main>
+    <section class="section container" id="comfort">
+      <div class="section-head">
+        <p class="eyebrow">まず、悩みをほどく</p>
+        <h2>「自分だけが困っている」ではなく、授業を変える前に誰もが通る現在地点です。</h2>
+        <p>
+          生徒の主体性を引き出すこと、企業素材を授業に落とし込むこと、探究の評価をすること、
+          成果を説明すること。どれも一人で抱え込む必要はありません。
+        </p>
+      </div>
+      <div class="photo-stories">
+        <article><img src="./assets/photos/tp-chart.jpg" alt="教員が対話しながら授業の振り返りをしている様子"><h3>教育観を言葉にする</h3><p>頭の中にある思いや経験を、授業改善の手がかりとして整理します。</p></article>
+        <article><img src="./assets/photos/classroom-dialogue.jpg" alt="教室で先生が生徒に説明している様子"><h3>対話型の授業へ</h3><p>問い、活動、フィードバックを少しずつ授業に組み込みます。</p></article>
+        <article><img src="./assets/photos/students-pbl.jpg" alt="高校生がグループで探究活動に取り組む様子"><h3>探究・PBLを扱いやすく</h3><p>成果物、評価、振り返りまで見通して進められるようにします。</p></article>
+        <article><img src="./assets/photos/reflection-tablet.jpg" alt="タブレットで振り返りや成果を確認している様子"><h3>成果を残し、共有する</h3><p>授業後の学びを、次の改善や進路支援に接続します。</p></article>
+      </div>
+    </section>
+
+    <section class="section container split" id="check">
+      <div class="panel intro-panel">
+        <p class="eyebrow">Self Check</p>
+        <h2>教員リフレクション・セルフチェック</h2>
+        <p>
+          24項目に、いまの感覚で回答してください。良し悪しを判定するものではなく、
+          ご自身の状態を整理し、相談・研修・授業改善につなげるためのものです。
+        </p>
+        <div class="form-grid">
+          <label>お名前・ニックネーム<input id="teacherName" type="text" placeholder="例：探究担当A先生" /></label>
+          <label>所属・学校名<input id="schoolName" type="text" placeholder="例：〇〇高校" /></label>
+          <label>メールアドレス<input id="teacherEmail" type="email" placeholder="例：teacher@example.jp" /></label>
+          <label>主な担当
+            <select id="teacherRole">
+              <option>担任・副担任</option>
+              <option>探究担当</option>
+              <option>進路指導担当</option>
+              <option>情報・DX担当</option>
+              <option>管理職・推進担当</option>
+              <option>その他</option>
+            </select>
+          </label>
+        </div>
+        <div class="privacy-box">
+          <strong>安心して入力してください</strong>
+          <p>入力内容はこの画面内で処理されます。相談メールを作成するボタンを押した場合のみ、メール本文に結果が入ります。</p>
+        </div>
+      </div>
+      <aside class="panel progress-panel">
+        <div class="ring" id="progressRing"><span>0%</span></div>
+        <h3>回答進捗</h3>
+        <p id="progressText">未回答です</p>
+        <img src="./assets/photos/online-workshop.jpg" alt="教員研修のイメージ" />
+      </aside>
+    </section>
+
+    <section class="section container worry-section">
+      <div class="panel">
+        <p class="eyebrow">いま気になっていること</p>
+        <h2>言葉にしづらい悩みも、まず選ぶだけで大丈夫です。</h2>
+        <div id="concernChips" class="chip-grid"></div>
+        <label class="free-note">自由記述：今、いちばん吐き出したいこと
+          <textarea id="freeConcern" rows="4" placeholder="例：探究の授業を任されたが、どこまで設計すればよいかわからない。企業の話をどう授業に変えればよいか不安。"></textarea>
+        </label>
+      </div>
+    </section>
+
+    <section class="section container question-section">
+      <div class="section-head compact">
+        <p class="eyebrow">24 Questions</p>
+        <h2>現在の感覚に近いものを選んでください。</h2>
+      </div>
+      <form id="assessmentForm" class="questions" aria-label="セルフチェック質問"></form>
+      <div class="sticky-submit">
+        <div>
+          <strong id="answerCount">0 / 24 問回答</strong>
+          <span>すべて回答すると診断できます</span>
+        </div>
+        <button class="btn primary" id="scoreBtn" type="button" disabled>結果を見る</button>
+      </div>
+    </section>
+
+    <section class="section container results hidden" id="results" aria-live="polite">
+      <div class="result-hero">
+        <div>
+          <p class="eyebrow">Your next step</p>
+          <h2 id="resultTitle">診断結果</h2>
+          <p id="resultLead"></p>
+        </div>
+        <div class="score-card">
+          <span>現在地点</span>
+          <strong id="totalScore">--</strong><small>/100</small>
+        </div>
+      </div>
+
+      <div class="dashboard-grid">
+        <section class="panel wide">
+          <h3>6領域スコア</h3>
+          <div id="barChart" class="bar-chart"></div>
+        </section>
+        <section class="panel image-panel"><img src="./assets/photos/dashboard-consult.jpg" alt="診断結果をもとに相談するイメージ"><h3>数値は優劣ではなく、相談の入口です</h3><p>低い領域ほど、次に支援を受ける理由が明確になります。</p></section>
+      </div>
+
+      <div class="dashboard-grid three">
+        <section class="panel"><h3>整理された悩み</h3><ul id="painList" class="check-list"></ul></section>
+        <section class="panel"><h3>変化のきっかけ</h3><ul id="changeList" class="check-list gold"></ul></section>
+        <section class="panel"><h3>相談で伝えるとよいこと</h3><ul id="talkList" class="check-list blue"></ul></section>
+      </div>
+
+      <section class="panel recommendation">
+        <div>
+          <p class="eyebrow">Recommended Path</p>
+          <h3 id="pathTitle">おすすめの進み方</h3>
+          <p id="pathText"></p>
+        </div>
+        <div class="path-steps" id="pathSteps"></div>
+      </section>
+
+      <section class="panel scenes-panel">
+        <div class="section-head compact left">
+          <p class="eyebrow">Learning scenes</p>
+          <h2>研修や相談の先にある活用シーン</h2>
+        </div>
+        <div class="scene-grid">
+          <figure><img src="./assets/photos/micro-teaching.jpg" alt="短時間の模擬授業を行う様子"><figcaption>短時間で試す</figcaption></figure>
+          <figure><img src="./assets/photos/lesson-design.jpg" alt="授業設計を説明している様子"><figcaption>授業案を整える</figcaption></figure>
+          <figure><img src="./assets/photos/business-dialogue.jpg" alt="企業や地域の人と授業内容を話し合う様子"><figcaption>企業素材を授業へ</figcaption></figure>
+          <figure><img src="./assets/photos/teacher-workshop.jpg" alt="教員同士が研修で学び合う様子"><figcaption>校内に広げる</figcaption></figure>
+        </div>
+      </section>
+
+      <section class="panel corporate-flow">
+        <h3>企業カリキュラムにも、必要に応じて組み込めます</h3>
+        <p>企業・地域素材を授業化する過程で、先生が不安を抱えたまま実施しないよう、授業設計・模擬授業・振り返りを途中に挿入できます。</p>
+        <div class="flow"><span>企業素材</span><span>授業案づくり</span><span class="highlight">小さく試す</span><span>探究・PBL</span><span>振り返り</span><span>成果共有</span></div>
+      </section>
+
+      <section class="cta-panel">
+        <div>
+          <h3>一人で抱え込まず、結果をもとに相談できます。</h3>
+          <p>診断結果・悩み・自由記述をメール本文にまとめます。相談メールを作成し、必要に応じて文章を調整して送信してください。</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn primary" id="mailtoBtn" href="mailto:c7313y@gmail.com">相談メールを作成</a>
+          <button class="btn soft" id="downloadCsv" type="button">結果CSV出力</button>
+          <button class="btn light" id="copySummary" type="button">結果要約をコピー</button>
+        </div>
+      </section>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>Package owner: NOLTYプランナーズ / Supported by Edutex / Education OS: 副担任mirAI NEXT</p>
+      <p>本アプリは教員の自己理解・相談・研修導線設計のためのものです。人事評価や監視を目的とした利用は想定していません。</p>
+    </div>
+  </footer>
+
+  <script src="./app.js"></script>
+</body>
+</html>

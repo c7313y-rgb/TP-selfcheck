@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 240" role="img" aria-label="企業カリキュラムに研修を組み込む流れ">
+  <defs><linearGradient id="a" x1="0" x2="1"><stop stop-color="#0ea6a7"/><stop offset="1" stop-color="#1466c3"/></linearGradient></defs>
+  <rect width="900" height="240" rx="28" fill="#ffffff"/>
+  <rect x="20" y="20" width="860" height="200" rx="24" fill="#f4fbfd" stroke="#cfe4ee"/>
+  <g font-family="sans-serif" font-weight="700" text-anchor="middle">
+    <g transform="translate(104 118)"><circle r="42" fill="#0ea6a7"/><text y="8" fill="#fff" font-size="28">1</text><text y="74" fill="#0a1e35" font-size="18">企業素材</text></g>
+    <g transform="translate(242 118)"><circle r="42" fill="#1466c3"/><text y="8" fill="#fff" font-size="28">2</text><text y="74" fill="#0a1e35" font-size="18">AI授業案</text></g>
+    <g transform="translate(390 118)"><circle r="48" fill="#c49122"/><text y="8" fill="#fff" font-size="28">3</text><text y="80" fill="#0a1e35" font-size="18">TP/模擬授業</text></g>
+    <g transform="translate(545 118)"><circle r="42" fill="#e25266"/><text y="8" fill="#fff" font-size="28">4</text><text y="74" fill="#0a1e35" font-size="18">PBL実施</text></g>
+    <g transform="translate(688 118)"><circle r="42" fill="#2f9665"/><text y="8" fill="#fff" font-size="28">5</text><text y="74" fill="#0a1e35" font-size="18">LP/TP記録</text></g>
+    <g transform="translate(818 118)"><circle r="42" fill="#0b2d56"/><text y="8" fill="#fff" font-size="28">6</text><text y="74" fill="#0a1e35" font-size="18">KPI共有</text></g>
+  </g>
+  <g stroke="url(#a)" stroke-width="8" stroke-linecap="round" fill="none" opacity=".75"><path d="M150 118h48"/><path d="M288 118h50"/><path d="M438 118h58"/><path d="M590 118h49"/><path d="M730 118h39"/></g>
+</svg>

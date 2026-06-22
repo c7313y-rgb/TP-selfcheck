@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 620" role="img" aria-label="先生と生徒が安心して対話する教室のイラスト">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#eaf8f7"/><stop offset=".55" stop-color="#fff7ea"/><stop offset="1" stop-color="#eef5ff"/></linearGradient>
+    <linearGradient id="screen" x1="0" x2="1"><stop stop-color="#0a7c86"/><stop offset="1" stop-color="#0d3f74"/></linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#12335a" flood-opacity=".18"/></filter>
+  </defs>
+  <rect width="900" height="620" rx="42" fill="url(#bg)"/>
+  <circle cx="735" cy="92" r="84" fill="#f5c56a" opacity=".35"/>
+  <circle cx="120" cy="120" r="62" fill="#48b7b2" opacity=".25"/>
+  <rect x="92" y="80" width="716" height="408" rx="36" fill="#fff" opacity=".88" filter="url(#shadow)"/>
+  <rect x="540" y="112" width="210" height="150" rx="16" fill="url(#screen)"/>
+  <rect x="560" y="134" width="72" height="14" rx="7" fill="#ffffff" opacity=".75"/>
+  <rect x="560" y="164" width="150" height="10" rx="5" fill="#ffffff" opacity=".35"/>
+  <rect x="560" y="190" width="120" height="10" rx="5" fill="#ffffff" opacity=".35"/>
+  <path d="M572 232 C600 202 632 218 654 190 C680 158 715 178 730 148" fill="none" stroke="#7de3df" stroke-width="8" stroke-linecap="round"/>
+  <rect x="197" y="365" width="505" height="54" rx="22" fill="#e6eef8"/>
+  <ellipse cx="450" cy="421" rx="245" ry="28" fill="#b9cce2" opacity=".45"/>
+  <g transform="translate(178 165)">
+    <circle cx="58" cy="54" r="38" fill="#ffd8b7"/>
+    <path d="M18 44 C28 10 83 4 98 45 C72 32 44 32 18 44Z" fill="#1d3d63"/>
+    <rect x="25" y="96" width="74" height="118" rx="26" fill="#0b6583"/>
+    <rect x="42" y="116" width="40" height="92" rx="14" fill="#fff" opacity=".88"/>
+    <path d="M18 126 C-22 154 -10 194 28 196" fill="none" stroke="#0b6583" stroke-width="18" stroke-linecap="round"/>
+    <path d="M100 124 C145 138 142 174 110 188" fill="none" stroke="#0b6583" stroke-width="18" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(360 210)">
+    <circle cx="52" cy="45" r="32" fill="#ffd8b7"/>
+    <path d="M20 42 C28 16 70 9 84 42 C64 35 43 34 20 42Z" fill="#233b55"/>
+    <rect x="18" y="84" width="72" height="104" rx="22" fill="#1a3d68"/>
+    <rect x="35" y="98" width="38" height="78" rx="12" fill="#fff" opacity=".9"/>
+  </g>
+  <g transform="translate(480 230)">
+    <circle cx="50" cy="40" r="30" fill="#ffd8b7"/>
+    <path d="M20 35 C36 7 76 18 82 44 C57 34 36 34 20 35Z" fill="#263c55"/>
+    <rect x="16" y="78" width="70" height="98" rx="22" fill="#2b7f74"/>
+    <rect x="32" y="92" width="38" height="72" rx="12" fill="#fff" opacity=".9"/>
+  </g>
+  <rect x="300" y="328" width="220" height="110" rx="18" fill="#ffffff" stroke="#c7d8ea" stroke-width="4"/>
+  <rect x="326" y="350" width="168" height="12" rx="6" fill="#55b7b4"/>
+  <rect x="326" y="380" width="120" height="10" rx="5" fill="#cddcec"/>
+  <rect x="326" y="405" width="150" height="10" rx="5" fill="#cddcec"/>
+  <g transform="translate(90 420)">
+    <rect x="0" y="0" width="720" height="86" rx="28" fill="#fff" opacity=".8"/>
+    <circle cx="58" cy="43" r="24" fill="#0ea6a7"/><path d="M45 43h26M58 30v26" stroke="#fff" stroke-width="6" stroke-linecap="round"/>
+    <text x="100" y="38" font-family="sans-serif" font-size="24" font-weight="700" fill="#0a1e35">評価ではなく、先生の現在地点をやさしく見える化</text>
+    <text x="100" y="66" font-family="sans-serif" font-size="18" fill="#58708a">TP研修・対話型授業・企業カリキュラム実装への安心導線</text>
+  </g>
+</svg>
